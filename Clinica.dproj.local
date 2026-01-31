@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/01/20 19:52:17.000.546,=C:\Users\alternativa-admin\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/01/25 16:24:31.624,=C:\Users\alternativa-admin\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/01/25 16:25:07.864,C:\Users\alternativa-admin\Desktop\DELPHI\7-SistemaClinica\UnitPrincipalClinica.pas=C:\Users\alternativa-admin\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/01/25 16:25:07.864,C:\Users\alternativa-admin\Desktop\DELPHI\7-SistemaClinica\UnitPrincipalClinica.dfm=C:\Users\alternativa-admin\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2026/01/25 16:25:15.860,C:\Users\alternativa-admin\Desktop\DELPHI\7-SistemaClinica\Clinica.dproj=C:\Users\alternativa-admin\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>2026/01/25 17:37:15.426,=C:\Users\alternativa-admin\Desktop\DELPHI\7-SistemaClinica\Unit2.pas</Transaction>
+    <Transaction>2026/01/25 17:37:37.182,C:\Users\alternativa-admin\Desktop\DELPHI\7-SistemaClinica\unitCadPaciente.dfm=C:\Users\alternativa-admin\Desktop\DELPHI\7-SistemaClinica\Unit2.dfm</Transaction>
+    <Transaction>2026/01/25 17:37:37.182,C:\Users\alternativa-admin\Desktop\DELPHI\7-SistemaClinica\unitCadPaciente.pas=C:\Users\alternativa-admin\Desktop\DELPHI\7-SistemaClinica\Unit2.pas</Transaction>
+    <Transaction>2026/01/25 17:37:51.196,=C:\Users\alternativa-admin\Desktop\DELPHI\7-SistemaClinica\Unit3.pas</Transaction>
+    <Transaction>2026/01/25 17:38:14.553,C:\Users\alternativa-admin\Desktop\DELPHI\7-SistemaClinica\unitCadAgendamento.dfm=C:\Users\alternativa-admin\Desktop\DELPHI\7-SistemaClinica\Unit3.dfm</Transaction>
+    <Transaction>2026/01/25 17:38:14.553,C:\Users\alternativa-admin\Desktop\DELPHI\7-SistemaClinica\unitCadAgendamento.pas=C:\Users\alternativa-admin\Desktop\DELPHI\7-SistemaClinica\Unit3.pas</Transaction>
+    <Transaction>2026/01/25 18:52:13.807,=C:\Users\alternativa-admin\Desktop\DELPHI\7-SistemaClinica\Unit1.pas</Transaction>
+    <Transaction>2026/01/25 19:17:06.731,C:\Users\alternativa-admin\Desktop\DELPHI\7-SistemaClinica\unitDM.pas=C:\Users\alternativa-admin\Desktop\DELPHI\7-SistemaClinica\Unit1.pas</Transaction>
+    <Transaction>2026/01/25 19:17:06.731,C:\Users\alternativa-admin\Desktop\DELPHI\7-SistemaClinica\unitDM.dfm=C:\Users\alternativa-admin\Desktop\DELPHI\7-SistemaClinica\Unit1.dfm</Transaction>
+  </Transactions>
+</BorlandProject>
